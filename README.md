@@ -1,5 +1,8 @@
 # বাগানবন্ধু (GardenBondhu)
 
+
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/gardenbondhu.svg" width="100%" alt="গার্ডেনবন্ধু: tell us your space → get plant recommendations → follow care guides → track growth"/>
+
 Bangla gardening app for people in Bangladesh who are new to growing things.
 Plant care guides, a leaf-symptom checker for figuring out what's wrong with
 a sick plant, a personal garden log with watering/fertilizing reminders, and
